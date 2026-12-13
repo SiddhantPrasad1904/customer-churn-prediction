@@ -1,0 +1,4 @@
+customerID,tenure,MonthlyCharges,TotalCharges,Contract,InternetService,TechSupport,PaymentMethod
+SAMPLE-01,2,95,190,Month-to-month,Fiber optic,No,Electronic check
+SAMPLE-02,52,54,2808,Two year,DSL,Yes,Credit card (automatic)
+SAMPLE-03,18,62,1116,One year,DSL,No,Mailed check
